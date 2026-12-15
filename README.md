@@ -8,7 +8,7 @@
 
 **English** · [Français](README.fr.md)
 
-<a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=masiwan-labs&amp;repository=glasshaus-themes&amp;category=theme"><img alt="Open Marketplace repository on My Home Assistant" src="https://my.home-assistant.io/badges/hacs_repository.svg"></a>
+<a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=masiwan-labs&amp;repository=glasshaus-themes&amp;category=theme"><img alt="Install the themes" src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/brand/button-install-themes.png" height="46"></a>
 
 <img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/preview-themes.png" alt="The home view on a computer and two phones, in the Midnight, Frost and Pastel themes" width="100%">
 
@@ -25,7 +25,7 @@
 
 ## Install
 
-1. Press the **Open in Home Assistant** badge above, or in *Settings › Marketplace*, **Add from link**:
+1. Press **Install the themes** above, or in *Settings › Marketplace*, **Add from link**:
    `masiwan-labs/glasshaus-themes`, type **Theme**.
 2. **Install**. Home Assistant loads the themes right away: no restart, no file to copy.
 3. Install the [Glasshaus cards](https://github.com/masiwan-labs/glasshaus) too, then run their **setup wizard**:
