@@ -14,6 +14,8 @@
 
 </div>
 
+## Themes
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-midnight.png" alt="Glasshaus Midnight: dark glass over a blue and amber night" width="49%">
 <img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-frost.png" alt="Glasshaus Frost: bright, white frosted glass" width="49%">
