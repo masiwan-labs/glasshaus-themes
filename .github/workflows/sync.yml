@@ -1,0 +1,60 @@
+name: Sync
+
+# Copies the themes of each new Glasshaus release into themes/glasshaus.yaml,
+# then publishes a release with the same version number (the Marketplace installs releases).
+on:
+  schedule:
+    - cron: '23 */3 * * *'   # every 3 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: sync
+
+jobs:
+  sync:
+    name: Copy the latest Glasshaus themes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Compare versions
+        id: version
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          upstream=$(gh api repos/masiwan-labs/glasshaus/releases/latest --jq .tag_name)
+          ours=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name 2>/dev/null || echo none)
+          echo "Glasshaus: $upstream · here: $ours" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "tag=$upstream" >> "$GITHUB_OUTPUT"
+          [ "$upstream" != "$ours" ] && echo "new=true" >> "$GITHUB_OUTPUT" || true
+
+      - name: Copy the themes
+        if: steps.version.outputs.new == 'true'
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          curl -fsSL "https://github.com/masiwan-labs/glasshaus/releases/download/$TAG/glasshaus-themes.yaml" -o /tmp/themes.yaml
+          grep -q '^Glasshaus Midnight:' /tmp/themes.yaml || { echo "Unexpected file" >&2; exit 1; }
+          {
+            echo "# Glasshaus themes for Home Assistant: Midnight, Frost, Pastel and Auto."
+            echo "# Copied automatically from each Glasshaus release (https://github.com/masiwan-labs/glasshaus): do not edit here."
+            echo
+            sed '1,3d' /tmp/themes.yaml
+          } > themes/glasshaus.yaml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add themes/glasshaus.yaml
+          git diff --cached --quiet || git commit -m "feat: themes from Glasshaus $TAG"
+          git push
+
+      - name: Publish the release
+        if: steps.version.outputs.new == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          gh release create "$TAG" --target main --title "$TAG" \
+            --notes "Themes from [Glasshaus $TAG](https://github.com/masiwan-labs/glasshaus/releases/tag/$TAG)."
+          echo "## Release $TAG published" >> "$GITHUB_STEP_SUMMARY"

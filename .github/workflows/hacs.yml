@@ -1,0 +1,22 @@
+name: HACS
+
+# Checks that the repository follows the Marketplace (HACS) rules for a theme.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '29 5 * * 1'   # Monday, 6:29 in Paris (winter time)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hacs:
+    name: HACS rules
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@main
+        with:
+          category: theme
