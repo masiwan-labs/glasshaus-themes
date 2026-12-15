@@ -14,12 +14,14 @@
 
 </div>
 
-| Thème | Ambiance |
-| --- | --- |
-| **Glasshaus Midnight** | Sombre, bleu nuit avec des lueurs chaudes |
-| **Glasshaus Frost** | Clair, givré et lumineux |
-| **Glasshaus Pastel** | Doux, couleurs pastel claires |
-| **Glasshaus Auto** | Frost en mode clair, Midnight en mode sombre (conseillé) |
+<p align="center">
+<img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-midnight-fr.png" alt="Glasshaus Midnight : verre sombre sur une nuit bleue et ambre" width="49%">
+<img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-frost-fr.png" alt="Glasshaus Frost : verre blanc dépoli, lumineux" width="49%">
+</p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-pastel-fr.png" alt="Glasshaus Pastel : lavande douce, boutons ronds sombres" width="49%">
+<img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-auto-fr.png" alt="Glasshaus Auto : Frost le jour, Midnight la nuit (conseillé)" width="49%">
+</p>
 
 ## Installer
 

@@ -14,12 +14,14 @@
 
 </div>
 
-| Theme | Mood |
-| --- | --- |
-| **Glasshaus Midnight** | Dark, deep blue with warm glows |
-| **Glasshaus Frost** | Light, icy and bright |
-| **Glasshaus Pastel** | Soft, light pastel colours |
-| **Glasshaus Auto** | Frost in light mode, Midnight in dark mode (recommended) |
+<p align="center">
+<img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-midnight.png" alt="Glasshaus Midnight: dark glass over a blue and amber night" width="49%">
+<img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-frost.png" alt="Glasshaus Frost: bright, white frosted glass" width="49%">
+</p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-pastel.png" alt="Glasshaus Pastel: soft lavender, dark round buttons" width="49%">
+<img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-auto.png" alt="Glasshaus Auto: Frost by day, Midnight at night (recommended)" width="49%">
+</p>
 
 ## Install
 
