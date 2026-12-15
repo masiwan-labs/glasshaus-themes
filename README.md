@@ -14,6 +14,8 @@
 
 </div>
 
+## Themes
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-midnight.png" alt="Glasshaus Midnight: dark glass over a blue and amber night" width="49%">
 <img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/themes/theme-frost.png" alt="Glasshaus Frost: bright, white frosted glass" width="49%">
@@ -25,7 +27,9 @@
 
 ## Install
 
-1. Press **Install the themes** above, or in *Settings › Marketplace*, **Add from link**:
+<p><a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=masiwan-labs&amp;repository=glasshaus-themes&amp;category=theme"><img alt="Install the themes" src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/brand/button-install-themes.png" height="46"></a></p>
+
+1. Press **Install the themes**, or in *Settings › Marketplace*, **Add from link**:
    `masiwan-labs/glasshaus-themes`, type **Theme**.
 2. **Install**. Home Assistant loads the themes right away: no restart, no file to copy.
 3. Install the [Glasshaus cards](https://github.com/masiwan-labs/glasshaus) too, then run their **setup wizard**:
