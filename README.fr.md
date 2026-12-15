@@ -8,7 +8,7 @@
 
 [English](README.md) · **Français**
 
-<a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=masiwan-labs&amp;repository=glasshaus-themes&amp;category=theme"><img alt="Installer dans Home Assistant" src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/brand/button-install.png" width="277"></a>
+<a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=masiwan-labs&amp;repository=glasshaus-themes&amp;category=theme"><img alt="Open Marketplace repository on My Home Assistant" src="https://my.home-assistant.io/badges/hacs_repository.svg"></a>
 
 <img src="https://raw.githubusercontent.com/masiwan-labs/glasshaus/main/docs/images/preview-themes.png" alt="L'accueil sur ordinateur et deux téléphones, dans les thèmes Midnight, Frost et Pastel" width="100%">
 
@@ -23,7 +23,7 @@
 
 ## Installer
 
-1. Appuyer sur le bouton **Installer dans Home Assistant** ci-dessus, ou dans *Paramètres › Marketplace*, **Ajouter depuis un lien** :
+1. Appuyer sur le badge **Ouvrir dans Home Assistant** ci-dessus, ou dans *Paramètres › Marketplace*, **Ajouter depuis un lien** :
    `masiwan-labs/glasshaus-themes`, type **Thème**.
 2. **Installer**. Home Assistant charge les thèmes tout de suite : pas de redémarrage, pas de fichier à copier.
 3. Installer aussi les [cards Glasshaus](https://github.com/masiwan-labs/glasshaus), puis lancer leur **assistant de démarrage** :
